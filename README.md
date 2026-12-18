@@ -1,11 +1,11 @@
 # Zeraig Amine
 
-مطور أدوات Windows، مهتم بتحليل الملفات الثنائية والهندسة العكسية البحثية، وبتشخيص السيارات ووحدات ECU ‏(OBD-II / DTC / CAN).
+Windows tools developer interested in binary analysis, reverse-engineering research, car diagnostics, and ECU systems (OBD-II / DTC / CAN).
 
-## مجالات العمل
-- أدوات Windows وتحليل الملفات الثنائية
-- هندسة عكسية بحثية
-- تشخيص سيارات وECU: ‏OBD-II، أكواد DTC، شبكة CAN
+## Focus areas
+- Windows tools and binary file analysis
+- Reverse-engineering research
+- Car diagnostics and ECU: OBD-II, DTC codes, CAN bus
 
-## اللغات والأدوات
+## Languages and tools
 Python • C# • C/C++
